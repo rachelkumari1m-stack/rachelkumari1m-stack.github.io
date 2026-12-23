@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy</title>
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;max-width:760px;margin:0 auto;padding:24px 16px 60px;background:#f4faff;color:#0b2540}
+@media (prefers-color-scheme:dark){body{background:#071433;color:#e6f3ff}a{color:#7cd6ff}}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:26px 0 6px}small{opacity:.7}
+</style>
+</head>
+<body>
+<h1>Privacy Policy for <span data-k="appName">Bubble Fish Reef</span></h1>
+<small>Last updated: <span data-k="updated">23 December 2026</span></small>
+
+<p>This policy explains how the Android game <b data-k="appName">Bubble Fish Reef</b> ("the app"), made by <b data-k="developerName">the developer</b>, handles information.</p>
+
+<h2>Information we collect</h2>
+<p>The app does not ask you to create an account and does not ask for your name, phone number, address or contacts. Your game progress (levels, coins, settings) is stored only on your device.</p>
+
+<h2>Ads (Google AdMob)</h2>
+<p>The app may show ads using Google AdMob. AdMob and its partners may collect and use your device's advertising ID, IP address (which can indicate approximate location), app interactions and diagnostic data to show ads, measure ad performance, prevent fraud and improve services. Where required (for example in the EEA and UK), you are asked for consent before personalised ads are shown. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information</a>.</p>
+
+<h2>Your choices</h2>
+<p>You can reset or delete your advertising ID, or turn off ad personalisation, in your Android Settings (Google &gt; Ads). Uninstalling the app removes the progress stored on your device.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and we do not knowingly collect personal information from them.</p>
+
+<h2>Data sharing, retention and security</h2>
+<p>We do not sell your data and we do not run our own servers that store personal data. Data collected by Google AdMob is handled under Google's policies. The app loads a small settings file from this website (ad frequency); no personal data is sent for this.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page.</p>
+
+<h2>Contact</h2>
+<p>Email: <a id="mail" href="#"><span data-k="email">YOUR_EMAIL@gmail.com</span></a></p>
+
+<hr>
+<p><b>हिंदी सारांश:</b> यह ऐप आपका नाम, फ़ोन नंबर या पता नहीं माँगता। गेम की प्रगति सिर्फ़ आपके फ़ोन में रहती है। विज्ञापन Google AdMob से दिखाए जा सकते हैं, जो विज्ञापन ID जैसी जानकारी इस्तेमाल कर सकता है। यह ऐप 13 साल से छोटे बच्चों के लिए नहीं है।</p>
+
+<script>
+fetch('site.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(s){
+  document.querySelectorAll('[data-k]').forEach(function(e){var v=s[e.getAttribute('data-k')]; if(v) e.textContent=v;});
+  if(s.email){document.getElementById('mail').href='mailto:'+s.email;}
+  if(s.appName) document.title='Privacy Policy - '+s.appName;
+}).catch(function(){});
+</script>
+</body>
+</html>
